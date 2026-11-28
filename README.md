@@ -17,5 +17,3 @@ The **unmodified** version of the game assets can be found for free at:
 - [Evil Dragon Pack HP](https://assetstore.unity.com/packages/3d/characters/creatures/evil-dragon-pack-hp-79398)
 - [Terrain Tools Sample Asset Pack](https://assetstore.unity.com/packages/2d/textures-materials/nature/terrain-tools-sample-asset-pack-145808)
 - [Unity Particle Pack](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-particle-pack-127325)
-
-Created, designed, and developed by [Lucas Coutinho](https://lucascoutinho.dev). Open sourced under the [MIT](LICENSE) license ❤️.
