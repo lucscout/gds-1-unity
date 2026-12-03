@@ -3,7 +3,7 @@ Small prototype made to test and study Unity's Universal Render Pipeline (URP) a
 
 ![Prototype Image](gdstd1.png)
 
-If you'd like to know more about the project and the development process, check its [page on my website](https://lucascoutinho.dev/projects/gds1).
+If you'd like to know more about the project and the development process, check its [page on my website](https://lucascoutinho.dev/gh/projects/gds1).
 
 ## Play Online
 You can test it online on [Unity Play](https://play.unity.com/pt/games/cf44b639-2185-4618-9965-7c1a9f0d275b/gdstd-prototype-1).
